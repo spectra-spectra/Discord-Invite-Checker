@@ -1,0 +1,10 @@
+{
+  "threads": 155,
+  "max_retries_rate_limit": 15,
+  "save_vanity": true,
+  "use_blacklist": true,
+  "show_only_valid": true,
+  "minimum_members": 230,
+  "minimum_boosts": 2,
+  "minimum_online": 20
+}
